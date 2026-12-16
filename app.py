@@ -25,3 +25,8 @@ def in_tiep():
 
 if __name__ == "__main__":
     print("Hàng đợi in phòng máy")
+    print("Gửi lệnh SV1 (5 trang - hợp lệ):", gui_lenh_in("25S1080036", 5))
+    print("Gửi lại SV1 (trùng hàng đợi):", gui_lenh_in("25S1080036", 3))
+    print("Gửi SV2 (0 trang - không hợp lệ):", gui_lenh_in("25S1020001", 0))
+    print("Gửi SV2 (25 trang - vượt tối đa):", gui_lenh_in("25S1020001", 25))
+    print("Gửi lệnh SV2 (12 trang - hợp lệ):", gui_lenh_in("25S1020002", 12))
