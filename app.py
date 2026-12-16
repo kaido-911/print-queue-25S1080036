@@ -6,7 +6,13 @@ hang_doi = []  # mỗi lệnh in: {"ma_sv": ..., "so_trang": ...}, theo thứ t�
 
 
 def gui_lenh_in(ma_sv, so_trang):
-    pass
+    if so_trang < 1 or so_trang > TRANG_TOI_DA:
+        return False
+    for lenh in hang_doi:
+        if lenh["ma_sv"] == ma_sv:
+            return False
+    hang_doi.append({"ma_sv": ma_sv, "so_trang": so_trang})
+    return True
 
 
 def xem_hang_doi():
@@ -19,3 +25,8 @@ def in_tiep():
 
 if __name__ == "__main__":
     print("Hàng đợi in phòng máy")
+    print("Gửi lệnh SV1 (5 trang - hợp lệ):", gui_lenh_in("25S1080036", 5))
+    print("Gửi lại SV1 (trùng hàng đợi):", gui_lenh_in("25S1080036", 3))
+    print("Gửi SV2 (0 trang - không hợp lệ):", gui_lenh_in("25S1020001", 0))
+    print("Gửi SV2 (25 trang - vượt tối đa):", gui_lenh_in("25S1020001", 25))
+    print("Gửi lệnh SV2 (12 trang - hợp lệ):", gui_lenh_in("25S1020002", 12))
