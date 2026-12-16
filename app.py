@@ -34,3 +34,5 @@ if __name__ == "__main__":
     print("Gửi SV2 (0 trang - không hợp lệ):", gui_lenh_in("25S1020001", 0))
     print("Gửi SV2 (25 trang - vượt tối đa):", gui_lenh_in("25S1020001", 25))
     print("Gửi lệnh SV2 (12 trang - hợp lệ):", gui_lenh_in("25S1020002", 12))
+    tong_trang = xem_hang_doi()
+    print("Tổng số trang đang chờ in:", tong_trang)
