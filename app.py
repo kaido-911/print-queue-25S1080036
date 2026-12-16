@@ -44,3 +44,11 @@ if __name__ == "__main__":
     print("Gửi lệnh SV2 (12 trang - hợp lệ):", gui_lenh_in("25S1020002", 12))
     tong_trang = xem_hang_doi()
     print("Tổng số trang đang chờ in:", tong_trang)
+
+    print("In tiếp lần 1 (5 trang -> 7000):", in_tiep())
+    print("In tiếp lần 2 (12 trang -> 16800):", in_tiep())
+    print("In tiếp khi hàng đợi trống (-1):", in_tiep())
+    print("Gửi lệnh SV3 (15 trang - hợp lệ):", gui_lenh_in("25S1020003", 15))
+    print("In tiếp khi thiếu giấy (-1):", in_tiep())
+    print("Số giấy còn lại (13):", giay_con)
+    print("Số trang vẫn còn trong hàng đợi (15):", xem_hang_doi())
